@@ -517,7 +517,7 @@
     "demoUrl": "https://amna8977.github.io/WaterSmarter/",
     "codeUrl": "https://github.com/amna8977/WaterSmarter",
     "githubUsername": "Amna8977",
-    "imageSrc": "/gallery/screenshots/recvWTaz8cyuMmLdG.webp"
+    "imageSrc": ""
   },
   {
     "recordId": "recvkNDWC55aGoFJS",
@@ -1656,4 +1656,12 @@
   "githubUsername": "LyonMathPrep",
   "imageSrc": "/gallery/placeholder.svg"
 }
+    {
+    "recordId": "Sunsmart-additiom",
+    "projectName": "SunSmart",
+    "demoUrl": "https://amna8977.github.io/SunSmart/",
+    "codeUrl": "https://github.com/amna8977/SunSmart",
+    "githubUsername": "Amna8977",
+    "imageSrc": "/gallery/screenshots/Screenshot 2026-11-16 192004.png"
+  },
 ]
